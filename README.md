@@ -73,10 +73,10 @@ diabetes-prediction/
 
 ## ▶️ How to Run
 
-1. Clone the repository git clone
-2. Navigate to project folder - cd diabeted-prediction
-3. Install dependencies - pip install flask pandas numpy
-4. Run the app : python app.py
+1. Clone the repository git clone -> https://github.com/RajeshParishapogu/diabetes-prediction.git
+2. Navigate to project folder -> cd diabeted-prediction
+3. Install dependencies -> pip install flask pandas numpy
+4. Run the app -> python app.py
 5. Open browser -> http://127.0.0.1:5000/
 
 
