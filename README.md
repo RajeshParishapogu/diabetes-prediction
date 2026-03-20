@@ -85,10 +85,10 @@ diabetes-prediction/
 ## 📸 Screenshots
 
 ### 🏠 Home Page
-![Home]
+![Home](diabetspredict.png)
 
 ### 🔍 Prediction Result
-![Result]
+![Result](diabetsoutput.png)
 
 ---
 
