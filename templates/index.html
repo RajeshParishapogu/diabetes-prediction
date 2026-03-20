@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diabetes Prediction System</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Inter',sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+        }
+
+        .card{
+            width:700px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 25px 50px rgba(0,0,0,0.4);
+        }
+
+        .title{
+            text-align:center;
+            margin-bottom:10px;
+            font-size:28px;
+            font-weight:700;
+            color:#0f3057;
+        }
+
+        .subtitle{
+            text-align:center;
+            font-size:14px;
+            color:#666;
+            margin-bottom:30px;
+        }
+
+        .form-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:20px;
+        }
+
+        input{
+            padding:12px;
+            border:1px solid #ddd;
+            border-radius:10px;
+            font-size:14px;
+            transition:0.3s;
+        }
+
+        input:focus{
+            border-color:#0077ff;
+            box-shadow:0 0 8px rgba(0,119,255,0.4);
+            outline:none;
+        }
+
+        button{
+            margin-top:30px;
+            width:100%;
+            padding:14px;
+            background:linear-gradient(45deg,#0077ff,#00c6ff);
+            border:none;
+            border-radius:12px;
+            font-size:16px;
+            font-weight:600;
+            color:white;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            transform:scale(1.03);
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .footer-note{
+            margin-top:20px;
+            text-align:center;
+            font-size:12px;
+            color:#888;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="title">Diabetes Risk Assessment</div>
+    <div class="subtitle">
+        Clinical Health Parameter Based Prediction System
+    </div>
+
+    <form action="/predict" method="POST">
+
+        <div class="form-grid">
+            <input type="number" name="Pregnancies" placeholder="Pregnancies" required>
+            <input type="number" name="Glucose" placeholder="Glucose Level" required>
+            <input type="number" name="BloodPressure" placeholder="Blood Pressure" required>
+            <input type="number" name="SkinThickness" placeholder="Skin Thickness" required>
+            <input type="number" name="Insulin" placeholder="Insulin Level" required>
+            <input type="number" step="any" name="BMI" placeholder="BMI" required>
+            <input type="number" step="any" name="DiabetesPedigreeFunction" placeholder="Genetic Factor" required>
+            <input type="number" name="Age" placeholder="Age" required>
+        </div>
+
+        <button type="submit">Predict Diabetes Risk</button>
+
+    </form>
+
+    <div class="footer-note">
+        AI-Powered Medical Classification Model
+    </div>
+
+</div>
+
+</body>
+</html>

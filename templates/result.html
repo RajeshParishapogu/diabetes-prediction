@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diabetes Prediction Result</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Inter',sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+        }
+
+        .card{
+            width:600px;
+            background:white;
+            padding:50px;
+            border-radius:20px;
+            box-shadow:0 25px 50px rgba(0,0,0,0.4);
+            text-align:center;
+        }
+
+        .title{
+            font-size:26px;
+            font-weight:700;
+            color:#0f3057;
+            margin-bottom:20px;
+        }
+
+        .result-box{
+            margin:25px 0;
+            padding:20px;
+            border-radius:15px;
+            font-size:22px;
+            font-weight:600;
+            background:linear-gradient(45deg,#0077ff,#00c6ff);
+            color:white;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .accuracy{
+            margin-top:15px;
+            font-size:14px;
+            color:#555;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:30px;
+            padding:12px 30px;
+            background:linear-gradient(45deg,#0077ff,#00c6ff);
+            color:white;
+            text-decoration:none;
+            border-radius:12px;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            transform:scale(1.05);
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .footer-note{
+            margin-top:20px;
+            font-size:12px;
+            color:#888;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="title">Diabetes Risk Assessment Result</div>
+
+    <div class="result-box">
+        {{ prediction }}
+    </div>
+
+    <div class="accuracy">
+        Model Accuracy (R² Score): {{ accuracy }}
+    </div>
+
+    <a href="/" class="btn">Evaluate Another Patient</a>
+
+    <div class="footer-note">
+        AI-Based Clinical Decision Support System
+    </div>
+
+</div>
+
+</body>
+</html>
